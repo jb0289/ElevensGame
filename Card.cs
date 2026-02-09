@@ -1,8 +1,10 @@
 using System;
 using System.Collections.Generic;
 
-class Card
+// Card class 
+public class Card
 {
+    // Arrays for values and suits
     public static  string[] Suits = { "Hearts", "Diamonds", "Clubs", "Spades" };
     public static string[] Values = { "A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K" };
 
@@ -15,24 +17,32 @@ class Card
         this.value = value;
     }
 
-public int Get_Value()
-{
-    return value;
-}
+    // get the value
+    public int Get_Value()
+    {
+        return value;
+    }
 
-public string Get_Suit()
-{
-    return suit;
-}
+    // get the suit
+    public string Get_Suit()
+    {
+        return suit;
+    }
 
-    
-public bool IsItAFaceCard()
-{
-    return value >= 11 && value <= 13;
-}
+    // check if it's a face card (J, Q, K)
+    public bool IsItAFaceCard()
+    {
+        return value >= 11 && value <= 13;
+    }
 
-public string To_String()
-{
-    return value + suit;
-}
+    public string To_String()
+    {
+        return value + suit;
+    }
+
+    // Formats the card for display
+    public string GetDisplayName()
+    {
+        return Values[value - 1] + " of " + suit;
+    }
 }
